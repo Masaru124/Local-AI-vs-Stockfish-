@@ -1,0 +1,9 @@
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "llama3.2:3b (Pure Local AI)"]
+[Black "Stockfish 19"]
+[Result "0-1"]
+
+1. e4 e6 2. c4 d5 3. exd5 c5 4. Qg4 exd5 5. Qe2+ Be7 6. Qe4 dxe4 7. g3 e3 8. dxe3 h5 9. e4 Na6 10. Nf3 Nb4 11. Bh3 Bg4 12. Bxg4 Nc2+ 13. Ke2 hxg4 14. Ng5 Qd4 15. Nxf7 Qxc4+ 16. Kd2 Kxf7 17. Nc3 Nxa1 18. Re1 Rd8+ 19. Nd5 Nf6 20. e5 Qxd5+ 21. Ke3 Qe4# 0-1
