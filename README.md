@@ -51,9 +51,7 @@ This repo holds the exact reproducible Python harness, full JSON match log (`see
 - `data/chess_games_v4.json` — Move-by-move FENs, Stockfish centipawn evals, cheats, illegal guesses, and verbatim Llama quotes
 - `data/round1_legal_v4.pgn` — Standard PGN of Round 1 (`21. Ke3 Qe4# 0-1`)
 
-## Related Episodes
 
-- **Episode 1 (`Liar's Poker`):** [YouTube](https://www.youtube.com/watch?v=b-pMNPisenw) · [GitHub](https://github.com/Masaru124/Liar-s-Poker)
 
 ## Credits & License
 
